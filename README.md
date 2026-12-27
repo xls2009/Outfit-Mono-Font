@@ -16,3 +16,6 @@ In 23rd December 2026, I decided to create a monospaced font that designed to pa
 Both Alex Console and Outfit Mono fonts are licensed under "SIL Open Font License 1.1". You can download or modify these fonts for free. Note that you cannot resell these fonts as the license said, this also applies to the font that you modify.
 
 For some reason, both Alex Console and Outfit Mono fonts are only come in single weight at this time, and I don't have plans to make the Italic variant for these fonts.
+
+### Looking for Alex Console font site?
+[You can still visit the Alex Console font site at here](https://fontstruct.com/fontstructions/show/2891916/alex-console)
