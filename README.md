@@ -17,5 +17,8 @@ Both Alex Console and Outfit Mono fonts are licensed under "SIL Open Font Licens
 
 For some reason, both Alex Console and Outfit Mono fonts are only come in single weight at this time, and I don't have plans to make the Italic variant for these fonts.
 
+## Disclaimer
+XLS2009's Alex Console and Outfit Mono font is not affiliated with Outfit font, this also applies to other font creators and fonts with similar name made by different creators.
+
 ### Looking for Alex Console font site?
 [You can still visit the Alex Console font site at here](https://fontstruct.com/fontstructions/show/2891916/alex-console)
